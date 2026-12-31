@@ -1,0 +1,8 @@
+{
+  "appId": "com.eye3d.nisha",
+  "appName": "3D EYE",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  }
+}
